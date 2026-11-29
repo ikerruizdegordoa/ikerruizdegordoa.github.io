@@ -968,6 +968,37 @@ body.modo-noche .notation-shell{box-shadow:0 20px 55px rgba(0,0,0,.26)}
 #6x6 .fase-card > .caso-item { margin:12px 0; }
 @media (max-width:600px) { #6x6 .grid-casos { grid-template-columns:1fr; } #6x6 .visor-6x6-2d twisty-player { height:180px; } }
 </style><meta name="google-adsense-account" content="ca-pub-1826635122251249">
+
+<style id="affiliate-shop-styles">
+/* Tienda de afiliación: utiliza las variables globales para respetar el tema día/noche */
+#tienda-afiliados{max-width:1450px;margin:0 auto}
+.affiliate-shop{color:var(--text-main)}
+.affiliate-hero{padding:clamp(25px,5vw,55px);border:1px solid var(--border-color);border-radius:24px;background:linear-gradient(125deg,color-mix(in srgb,var(--accent-color) 12%,var(--bg-card)),var(--bg-card));margin-bottom:26px}
+.affiliate-kicker{font-size:.75rem;font-weight:900;letter-spacing:.14em;color:var(--accent-color)}
+.affiliate-hero h1{font-size:clamp(2rem,4vw,3.2rem);line-height:1.1;margin:10px 0;color:var(--text-main)}
+.affiliate-hero p{max-width:760px;color:var(--text-sub);line-height:1.7}
+.affiliate-disclosure{margin-top:16px;padding:12px 15px;border-radius:12px;background:var(--box-bg);border:1px solid var(--border-color);font-size:.86rem;color:var(--text-sub)}
+.affiliate-toolbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:22px 0}
+.affiliate-search{flex:1 1 240px;min-width:0;padding:12px 15px;border:1px solid var(--border-card);border-radius:11px;background:var(--bg-card);color:var(--text-main);font:inherit}
+.affiliate-filter{padding:11px 14px;border:1px solid var(--border-card);border-radius:11px;background:var(--bg-card);color:var(--text-main);font:inherit;max-width:100%}
+.affiliate-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:17px}
+.affiliate-product{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--border-color);border-radius:17px;background:var(--bg-card);box-shadow:0 6px 20px rgba(15,23,42,.055);transition:transform .18s,border-color .18s}
+.affiliate-product:hover{transform:translateY(-3px);border-color:var(--accent-color)}
+.affiliate-product-art{min-height:145px;display:grid;place-items:center;background:linear-gradient(135deg,color-mix(in srgb,var(--accent-color) 12%,var(--bg-subcard)),var(--bg-subcard));font-size:4.2rem}
+.affiliate-product-photo{min-height:160px;height:160px;padding:8px;background:#fff;overflow:hidden}.affiliate-product-photo img{display:block;width:100%;height:144px;object-fit:contain;border-radius:8px}
+.affiliate-product-body{display:flex;flex:1;flex-direction:column;padding:17px}
+.affiliate-product-category{font-size:.7rem;font-weight:850;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-color)}
+.affiliate-product h3{margin:7px 0;color:var(--text-main);font-size:1.08rem}
+.affiliate-product p{margin:0 0 16px;color:var(--text-sub);font-size:.88rem;line-height:1.55}
+.affiliate-cta{margin-top:auto;display:inline-flex;justify-content:center;align-items:center;gap:8px;padding:11px 14px;border-radius:10px;background:var(--accent-color);color:white;text-decoration:none;font-weight:800;border:0}
+.affiliate-cta.is-unconfigured{background:var(--btn-bg);color:var(--text-sub);border:1px dashed var(--border-card);cursor:not-allowed}
+.affiliate-empty{grid-column:1/-1;padding:30px;text-align:center;border:1px dashed var(--border-card);border-radius:14px;color:var(--text-sub)}
+.affiliate-how{margin-top:34px;padding:22px;border:1px solid var(--border-color);border-radius:17px;background:var(--box-bg)}
+.affiliate-how h2{margin-top:0}
+.affiliate-how code{overflow-wrap:anywhere}
+@media(max-width:600px){.affiliate-toolbar{align-items:stretch}.affiliate-filter{width:100%}.affiliate-hero{border-radius:17px}}
+</style>
+
 </head>
 <body>
 <div class="layout-grid">
@@ -998,6 +1029,7 @@ body.modo-noche .notation-shell{box-shadow:0 20px 55px rgba(0,0,0,.26)}
 <ul class="nav-lista">
 <li><a href="#inicio">Inicio</a></li>
 <li><a href="#timer">Timer</a></li>
+<li><a href="#tienda-afiliados">Tienda</a></li>
 <li><a href="#noticias">Noticias</a></li>
 <br/><hr/><br/>
 <p><b>Selecciona el cubo que quieres aprender a resolver:</b></p>
@@ -10797,8 +10829,73 @@ body.modo-noche .notation-shell{box-shadow:0 20px 55px rgba(0,0,0,.26)}
 <div class="fase-card" id="clock-variantes"><h3>Comparación de métodos</h3><table class="clock-alg-table"><thead><tr><th>Método</th><th>¿Se voltea durante la ejecución?</th><th>Valores memorizados</th><th>Idea principal</th></tr></thead><tbody><tr><td>7-Simul de Tommy Cherry</td><td>Sí, un <code>x2</code> entre caras.</td><td>6 (M1–M6).</td><td>Siete movimientos simultáneos con orden fijo y ajustes intuitivos.</td></tr><tr><td>No-flip (Sheerin)</td><td>No.</td><td>5 (M1–M5).</td><td>Memorizar la cara trasera y resolverla junto con la frontal mediante movimientos simultáneos.</td></tr></tbody></table><p>No existe una lista de algoritmos fijos para cada patrón de agujas: las fórmulas M se recalculan para cada mezcla. Lo que se memoriza es el procedimiento, las expresiones y el orden de ejecución.</p></div>
 <div class="fase-card" id="clock-practica"><h3>Consejos y plan de práctica</h3><ul><li><strong>Cuenta en módulo 12:</strong> después del 12 vuelves al 1.</li><li><strong>Elige el sentido más corto:</strong> siete horas hacia delante equivalen a cinco hacia atrás.</li><li><strong>Comprueba los pines:</strong> deben estar completamente arriba o abajo.</li><li><strong>No fuerces las ruedas:</strong> si ofrecen resistencia, revisa primero los pines.</li><li><strong>Practica el cálculo:</strong> la velocidad depende tanto de calcular bien como de girar rápido.</li><li><strong>Revisa las dos caras:</strong> no termines hasta que las 18 esferas señalen las 12.</li></ul><h4>Ruta recomendada</h4><ol><li>Aprende los nombres de los cuatro pines.</li><li>Practica las configuraciones U, R, D, L y ALL.</li><li>Resuelve las dos cruces.</li><li>Aprende a ajustar las cuatro esquinas.</li><li>Cuando lo hagas con seguridad, empieza a practicar 7-Simul.</li></ol><p><strong>Objetivo:</strong> resolver cualquier mezcla entendiendo la relación entre pines, ruedas y esferas.</p></div>
 </section>
+
+<!-- ==================== TIENDA DE AFILIACIÓN ==================== -->
+<section class="seccion-pagina" id="tienda-afiliados">
+  <div class="affiliate-shop">
+    <header class="affiliate-hero">
+      <span class="affiliate-kicker">EQUÍPATE · PRACTICA · MEJORA</span>
+      <h1>TIENDA DE SPEEDCUBING</h1>
+      <p>Encuentra cubos, accesorios y herramientas para disfrutar del speedcubing. Hemos organizado una selección de artículos útiles tanto para empezar como para seguir mejorando tus tiempos.</p>
+      <div class="affiliate-disclosure"><strong>Transparencia:</strong> Si realiza una compra a través de los enlaces de ésta página, nos ayuda mucho a seguir manteniendo y mejorando la web. MUCHAS GRACIAS!</div>
+    </header>
+
+    <div class="affiliate-toolbar">
+      <input class="affiliate-search" id="affiliateSearch" type="search" placeholder="Buscar cubos, lubricantes, timers..." aria-label="Buscar productos">
+      <select class="affiliate-filter" id="affiliateCategory" aria-label="Filtrar por categoría">
+        <option value="todos">Todas las categorías</option>
+        <option value="cubos">Cubos y puzzles</option>
+        <option value="accesorios">Accesorios</option>
+        <option value="entrenamiento">Entrenamiento</option>
+      </select>
+    </div>
+
+    <div class="affiliate-grid" id="affiliateProductGrid" aria-live="polite">
+      <article class="affiliate-product" data-category="cubos" data-search="GAN 356M 3x3 cubo magnetico speedcube 48 imanes">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-GAN365M.jpg" alt="Cubo GAN 356M 3x3 magnético" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>GAN 356M 3×3 magnético</h3>
+          <p>Cubo GAN 356M 3×3 con 48 imanes, diseñado para ofrecer giros rápidos, suaves y un buen control durante la práctica.</p>
+          <a class="affiliate-cta" data-affiliate="cubo3x3" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+      <article class="affiliate-product" data-category="cubos" data-search="GAN V100 Maglev UV 3x3 cubo magnetico ultraligero speedcube">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-GANV100.jpg" alt="Cubo GAN V100 Maglev UV 3x3" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>GAN V100 Maglev UV 3×3</h3>
+          <p>Cubo magnético ultraligero de GAN, con sistema Maglev y acabado UV. Una opción para quienes buscan rapidez, ligereza y un giro fluido.</p>
+          <a class="affiliate-cta" data-affiliate="ganv100" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+      <article class="affiliate-product" data-category="cubos" data-search="ROXENDA Qihang 3x3 cubo velocidad speed cube colores vivos etiqueta duradera">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-ROXENDA3X3.jpg" alt="Cubo de velocidad ROXENDA QiHang 3x3" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>ROXENDA QiHang 3×3</h3>
+          <p>Cubo de velocidad 3×3 con colores vivos y etiquetas resistentes. Una opción sencilla para practicar y disfrutar resolviendo el cubo.</p>
+          <a class="affiliate-cta" data-affiliate="roxenda3x3" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="affiliate-how">
+      <h2>¿Cómo funciona?</h2>
+      <ol>
+        <li>Explora los productos y pulsa el botón de la tienda que te interese.</li>
+        <li>La compra se realiza en la web del vendedor, que se encarga del pago, el envío y la atención posventa.</li>
+        <li>Si has llegado mediante un enlace de afiliado válido y se cumplen sus condiciones, la web puede recibir una comisión.</li>
+      </ol>
+      <p style="color:var(--text-sub);font-size:.88rem">Los productos mostrados son recomendaciones orientativas. Comprueba las características, disponibilidad, precio y condiciones en la tienda del vendedor antes de comprar.</p>
+    </div>
+  </div>
+</section>
 </main>
 <!-- ==================== PIE DE PÁGINA COMPLETO ==================== -->
+
+
+
 <footer class="pie-principal">
 <table align="center" cellpadding="8">
 <tr>
@@ -11482,5 +11579,76 @@ if (document.readyState === "loading") {
   renderFtoModels();
 }
 </script>
-<script>document.addEventListener("DOMContentLoaded",()=>{const i=document.getElementById("fto1l3t-search");if(!i)return;const cards=[...document.querySelectorAll(".fto-1l3t-case")],count=document.getElementById("fto1l3t-count");i.addEventListener("input",()=>{const q=i.value.trim().toLowerCase();let n=0;cards.forEach(c=>{const ok=!q||c.dataset.case.toLowerCase().includes(q);c.hidden=!ok;if(ok)n++});count.textContent=n+" de 179 casos";document.querySelectorAll(".fto-1l3t-family").forEach(h=>{let el=h.nextElementSibling;h.hidden=!!q&&(!el||![...el.children].some(c=>!c.hidden));if(el)el.hidden=h.hidden})})});</script></body>
+<script>document.addEventListener("DOMContentLoaded",()=>{const i=document.getElementById("fto1l3t-search");if(!i)return;const cards=[...document.querySelectorAll(".fto-1l3t-case")],count=document.getElementById("fto1l3t-count");i.addEventListener("input",()=>{const q=i.value.trim().toLowerCase();let n=0;cards.forEach(c=>{const ok=!q||c.dataset.case.toLowerCase().includes(q);c.hidden=!ok;if(ok)n++});count.textContent=n+" de 179 casos";document.querySelectorAll(".fto-1l3t-family").forEach(h=>{let el=h.nextElementSibling;h.hidden=!!q&&(!el||![...el.children].some(c=>!c.hidden));if(el)el.hidden=h.hidden})})});</script>
+<script id="affiliate-shop-script">
+(() => {
+  /*
+   * CONFIGURACIÓN DE ENLACES DE AFILIADO
+   * Sustituye cada cadena vacía por TU enlace de afiliado aprobado.
+   * No pegues aquí enlaces normales si esperas recibir comisiones.
+   * Ejemplo: cubo3x3: "https://...tu-enlace-de-afiliado..."
+   */
+  const affiliateLinks = {
+    cubo3x3: "https://link.amazon/B00AzvwkP",
+    ganv100: "https://link.amazon/B00FChJxZ",
+    roxenda3x3: "https://link.amazon/B0dTleQ0l",
+    cubo2x2: "",
+    cubo4x4: "",
+    timer: "",
+    tapete: "",
+    lubricante: "",
+    entrenamiento: "",
+    otrosPuzzles: ""
+  };
+
+  const grid = document.getElementById('affiliateProductGrid');
+  if (!grid) return;
+
+  grid.querySelectorAll('[data-affiliate]').forEach(link => {
+    const url = (affiliateLinks[link.dataset.affiliate] || '').trim();
+    if (url && /^https?:\/\//i.test(url)) {
+      link.href = url;
+      link.textContent = 'Ver producto en la tienda ↗';
+      link.classList.remove('is-unconfigured');
+      link.removeAttribute('aria-disabled');
+    } else {
+      link.href = '#';
+      link.textContent = 'Enlace próximamente';
+      link.classList.add('is-unconfigured');
+      link.setAttribute('aria-disabled', 'true');
+      link.addEventListener('click', event => event.preventDefault());
+    }
+  });
+
+  const search = document.getElementById('affiliateSearch');
+  const category = document.getElementById('affiliateCategory');
+  const cards = [...grid.querySelectorAll('.affiliate-product')];
+
+  function filterProducts() {
+    const query = search.value.trim().toLocaleLowerCase('es');
+    const selected = category.value;
+    let visible = 0;
+    cards.forEach(card => {
+      const matchesText = (card.dataset.search + ' ' + card.textContent).toLocaleLowerCase('es').includes(query);
+      const matchesCategory = selected === 'todos' || card.dataset.category === selected;
+      const show = matchesText && matchesCategory;
+      card.hidden = !show;
+      if (show) visible++;
+    });
+    let empty = grid.querySelector('.affiliate-empty');
+    if (!visible && !empty) {
+      empty = document.createElement('p');
+      empty.className = 'affiliate-empty';
+      empty.textContent = 'No se han encontrado productos. Prueba otra búsqueda o categoría.';
+      grid.appendChild(empty);
+    } else if (visible && empty) {
+      empty.remove();
+    }
+  }
+  search.addEventListener('input', filterProducts);
+  category.addEventListener('change', filterProducts);
+})();
+</script>
+
+</body>
 </html>
