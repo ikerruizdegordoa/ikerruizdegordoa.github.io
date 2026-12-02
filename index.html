@@ -999,6 +999,51 @@ body.modo-noche .notation-shell{box-shadow:0 20px 55px rgba(0,0,0,.26)}
 @media(max-width:600px){.affiliate-toolbar{align-items:stretch}.affiliate-filter{width:100%}.affiliate-hero{border-radius:17px}}
 </style>
 
+<style>
+
+/* Corrección: todas las tarjetas de afiliados comparten la misma cuadrícula */
+#affiliateProductGrid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr)) !important;
+  gap: 17px !important;
+  align-items: stretch;
+}
+#affiliateProductGrid > .affiliate-product {
+  display: flex !important;
+  flex-direction: column !important;
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  grid-column: auto !important;
+  margin: 0 !important;
+}
+#affiliateProductGrid > .affiliate-product .affiliate-product-art {
+  min-height: 160px;
+  height: 160px;
+  padding: 8px;
+  display: grid;
+  place-items: center;
+  background: #fff;
+  overflow: hidden;
+}
+#affiliateProductGrid > .affiliate-product .affiliate-product-art img {
+  display: block;
+  width: 100%;
+  height: 144px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+#affiliateProductGrid > .affiliate-product .affiliate-product-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 17px;
+}
+#affiliateProductGrid > .affiliate-product .affiliate-cta {
+  margin-top: auto;
+}
+
+</style>
 </head>
 <body>
 <div class="layout-grid">
@@ -10870,12 +10915,204 @@ body.modo-noche .notation-shell{box-shadow:0 20px 55px rgba(0,0,0,.26)}
         </div>
       </article>
       <article class="affiliate-product" data-category="cubos" data-search="ROXENDA Qihang 3x3 cubo velocidad speed cube colores vivos etiqueta duradera">
-        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-ROXENDA3X3.jpg" alt="Cubo de velocidad ROXENDA QiHang 3x3" loading="lazy"></div>
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-MEGAMINX-XMCUBERQY.jpg" alt="Megaminx" loading="lazy"></div>
         <div class="affiliate-product-body">
           <span class="affiliate-product-category">Cubos y puzzles</span>
-          <h3>ROXENDA QiHang 3×3</h3>
-          <p>Cubo de velocidad 3×3 con colores vivos y etiquetas resistentes. Una opción sencilla para practicar y disfrutar resolviendo el cubo.</p>
+          <h3>Megaminx</h3>
+          <p>Puzzle Megaminx para disfrutar de un reto de resolución diferente.</p>
           <a class="affiliate-cta" data-affiliate="roxenda3x3" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+      <article class="affiliate-product" data-category="cubos" data-search="GAN 17 M MagDrive 3x3 cubo magnetico speedcube GAN17MAGDRIVE">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-GAN17MAGDRIVE.jpg" alt="Cubo GAN 17 M MagDrive 3x3" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>GAN 17 M MagDrive 3×3</h3>
+          <p>Cubo de velocidad GAN 17 M con sistema MagDrive. Una opción de gama alta para speedcubers que buscan un giro preciso y personalizable.</p>
+          <a class="affiliate-cta" data-affiliate="gan17magdrive" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+      <article class="affiliate-product" data-category="cubos" data-search="Rubik's Cube 3x3 cubo clasico original puzzle">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-RUBIKS3X3.jpg" alt="Cubo Rubik's 3x3 clásico" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>Rubik’s Cube 3×3 clásico</h3>
+          <p>El clásico rompecabezas 3×3 para iniciarse en el cubing, practicar algoritmos y disfrutar resolviendo el cubo.</p>
+          <a class="affiliate-cta" data-affiliate="rubiks3x3" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+      <article class="affiliate-product" data-category="cubos" data-search="GAN 365 RS 3x3 cubo velocidad speedcube">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-GAN365RS.jpg" alt="Cubo GAN 365 RS 3x3" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>GAN 365 RS 3×3</h3>
+          <p>Cubo de velocidad 3×3 de GAN, pensado para practicar y mejorar tus tiempos de resolución.</p>
+          <a class="affiliate-cta" data-affiliate="gan365rs" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+      <article class="affiliate-product" data-category="cubos" data-search="D-FantiX 3x3 cubo de velocidad speedcube puzzle">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-D-FANTIX3X3.jpg" alt="Cubo D-FantiX 3x3" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>D-FantiX 3×3</h3>
+          <p>Cubo 3×3 de D-FantiX para disfrutar resolviendo el clásico rompecabezas y practicar tus habilidades.</p>
+          <a class="affiliate-cta" data-affiliate="dfantix3x3" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+      <article class="affiliate-product" data-category="cubos" data-search="CFMOUR 3x3 cubo de velocidad speedcube puzzle">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-CFMOUR3X3.jpg" alt="Cubo CFMOUR 3x3" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>CFMOUR 3×3</h3>
+          <p>Cubo 3×3 de CFMOUR para practicar resoluciones y disfrutar del clásico rompecabezas.</p>
+          <a class="affiliate-cta" data-affiliate="cfmour3x3" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+
+      <article class="affiliate-product" data-category="cubos" data-search="Monster Go 3x3 cubo speedcube">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-MONSTERGO3X3.jpg" alt="Cubo Monster Go 3×3" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>Monster Go 3×3</h3>
+          <p>Cubo 3×3 Monster Go para practicar, aprender y mejorar tus resoluciones.</p>
+          <a class="affiliate-cta" data-affiliate="monstergo3x3" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+      <article class="affiliate-product" data-category="cubos" data-search="3x3 Speed Cube cubo velocidad speedcube">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-3X3SPEEDCUBE.jpg" alt="Cubo 3×3 Speed Cube" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>3×3 Speed Cube</h3>
+          <p>Cubo de velocidad 3×3 para disfrutar del speedcubing y entrenar tus tiempos.</p>
+          <a class="affiliate-cta" data-affiliate="speedcube3x3" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+      <article class="affiliate-product" data-category="cubos" data-search="Swift Block 3.5S cubo puzzle">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-SWIFTBLOCK355S.jpg" alt="Swift Block 3.5S" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>Swift Block 3.5S</h3>
+          <p>Modelo Swift Block 3.5S para ampliar tu colección de puzzles y cubos.</p>
+          <a class="affiliate-cta" data-affiliate="swiftblock355s" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+      <article class="affiliate-product" data-category="cubos" data-search="GAN ME Frosted cubo GAN">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-GANMEFROSTED.jpg" alt="Cubo GAN ME Frosted" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>GAN ME Frosted</h3>
+          <p>Cubo GAN ME Frosted, una opción para quienes buscan añadir un modelo GAN a su colección.</p>
+          <a class="affiliate-cta" data-affiliate="ganmefrosted" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+
+      <article class="affiliate-product" data-category="cubos" data-search="cubo 3x3 speedcube cubing puzzle">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-CUBO3X3.jpg" alt="Cubo 3×3" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>Cubo 3×3</h3>
+          <p>Cubo 3×3 para practicar, mejorar tus tiempos y disfrutar del speedcubing.</p>
+          <a class="affiliate-cta" data-affiliate="pack43x3" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+      <article class="affiliate-product" data-category="cubos" data-search="pack 5 cubos oscuros cubing puzzle">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-PACK5CUBOSOSCUROS.jpg" alt="Pack de 5 cubos oscuros" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>Pack de 5 cubos oscuros</h3>
+          <p>Conjunto de cinco cubos con estética oscura para quienes buscan una colección diferente.</p>
+          <a class="affiliate-cta" data-affiliate="pack5oscuros" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+      <article class="affiliate-product" data-category="cubos" data-search="pack 7 cubos ROXENDA cubos puzzle">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-MEGAMINX-XMCUBERQY.jpg" alt="Megaminx" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>Megaminx</h3>
+          <p>Megaminx para disfrutar de un reto de resolución diferente.</p>
+          <a class="affiliate-cta" data-affiliate="pack7roxenda" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+      <article class="affiliate-product" data-category="cubos" data-search="MoYu RS3M V5 3x3 cubo velocidad speedcube">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-MOYURSM3V5.jpg" alt="Cubo MoYu RS3M V5 3×3" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>MoYu RS3M V5</h3>
+          <p>Cubo de velocidad MoYu RS3M V5 para practicar y mejorar tus tiempos de resolución.</p>
+          <a class="affiliate-cta" data-affiliate="moyursm3v5" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+
+      <article class="affiliate-product" data-category="cubos" data-search="juego de cubos puzzles rompecabezas set cubing">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-JUEGODECUBOS.jpg" alt="Juego de cubos y puzzles" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>Juego de cubos</h3>
+          <p>Juego de cubos y rompecabezas para disfrutar de distintos retos y poner a prueba tu habilidad.</p>
+          <a class="affiliate-cta" data-affiliate="juegodecubos" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+      <article class="affiliate-product" data-category="cubos" data-search="Warrior W 3x3 cubo velocidad speedcube">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-WARRIORW3X3.jpg" alt="Cubo Warrior W 3×3" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>Warrior W 3×3</h3>
+          <p>Cubo 3×3 Warrior W para practicar y disfrutar del speedcubing.</p>
+          <a class="affiliate-cta" data-affiliate="warriorw3x3" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+      <article class="affiliate-product" data-category="cubos" data-search="Rubik's Cube ReCube 3x3 cubo clasico">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-RUBIKSCUBERECUBE3X3.jpg" alt="Rubik's Cube ReCube 3×3" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>Rubik’s Cube ReCube 3×3</h3>
+          <p>Cubo 3×3 ReCube de Rubik’s para disfrutar del clásico rompecabezas.</p>
+          <a class="affiliate-cta" data-affiliate="rubikrecube3x3" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+      <article class="affiliate-product" data-category="cubos" data-search="GAN 17 MagDrive 3x3 cubo magnetico speedcube">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-GAN17MAGDRIVE3X3.jpg" alt="Cubo GAN 17 MagDrive 3×3" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>GAN 17 MagDrive 3×3</h3>
+          <p>Cubo GAN 17 MagDrive 3×3 para quienes buscan precisión y un giro avanzado.</p>
+          <a class="affiliate-cta" data-affiliate="gan17magdrive3x3" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+      <article class="affiliate-product" data-category="cubos" data-search="LiangCuber Cyclone Boys 3x3 cubo velocidad speedcube">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-LIANGCUBERCYCLONEBOYS3X3.jpg" alt="Cubo LiangCuber Cyclone Boys 3×3" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>LiangCuber Cyclone Boys 3×3</h3>
+          <p>Cubo 3×3 Cyclone Boys para practicar y disfrutar del speedcubing.</p>
+          <a class="affiliate-cta" data-affiliate="liangcubercycloneboys3x3" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+      <article class="affiliate-product" data-category="cubos" data-search="CFMOUR Magnetic 3x3 cubo magnetico speedcube">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-CFMOURMAGNETIC3X3.jpg" alt="Cubo CFMOUR Magnetic 3×3" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>CFMOUR Magnetic 3×3</h3>
+          <p>Cubo magnético 3×3 CFMOUR para entrenar y mejorar tus resoluciones.</p>
+          <a class="affiliate-cta" data-affiliate="cfmourmagnetic3x3" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+      <article class="affiliate-product" data-category="cubos" data-search="Rubik's Cube Light Up 3x3 cubo luminoso">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-RUBIKSCUBE-LIGHTUP3X3.jpg" alt="Rubik’s Cube Light Up 3×3" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>Rubik’s Cube Light Up 3×3</h3>
+          <p>Cubo Rubik’s 3×3 con iluminación para disfrutar de una versión diferente del clásico.</p>
+          <a class="affiliate-cta" data-affiliate="rubikscubelightup3x3" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
+        </div>
+      </article>
+      <article class="affiliate-product" data-category="cubos" data-search="Rubik's Cube 50 aniversario 3x3 edicion aniversario">
+        <div class="affiliate-product-art affiliate-product-photo"><img src="img/PRODUCTO-RUBIKS50ANIVERSARY3X3.jpg" alt="Rubik’s Cube 50th Anniversary 3×3" loading="lazy"></div>
+        <div class="affiliate-product-body">
+          <span class="affiliate-product-category">Cubos y puzzles</span>
+          <h3>Rubik’s Cube 50th Anniversary 3×3</h3>
+          <p>Edición conmemorativa del 50 aniversario del clásico cubo Rubik’s 3×3.</p>
+          <a class="affiliate-cta" data-affiliate="rubiks50anniversary3x3" href="#" rel="sponsored nofollow noopener" target="_blank">Enlace próximamente</a>
         </div>
       </article>
     </div>
@@ -10889,7 +11126,7 @@ body.modo-noche .notation-shell{box-shadow:0 20px 55px rgba(0,0,0,.26)}
       </ol>
       <p style="color:var(--text-sub);font-size:.88rem">Los productos mostrados son recomendaciones orientativas. Comprueba las características, disponibilidad, precio y condiciones en la tienda del vendedor antes de comprar.</p>
     </div>
-  </div>
+      </div>
 </section>
 </main>
 <!-- ==================== PIE DE PÁGINA COMPLETO ==================== -->
@@ -11591,7 +11828,28 @@ if (document.readyState === "loading") {
   const affiliateLinks = {
     cubo3x3: "https://link.amazon/B00AzvwkP",
     ganv100: "https://link.amazon/B00FChJxZ",
+    gan17magdrive: "https://link.amazon/B07ciq7Xa",
+    rubiks3x3: "https://link.amazon/B06ZnSb7H",
+    gan365rs: "https://link.amazon/B00crFRCV",
+    dfantix3x3: "https://link.amazon/B02vv6vQR",
+    cfmour3x3: "https://link.amazon/B0blsNTAW",
+    juegodecubos: "https://link.amazon/B03rJkRRC",
     roxenda3x3: "https://link.amazon/B0dTleQ0l",
+    monstergo3x3: "https://link.amazon/B0buTOwSg",
+    speedcube3x3: "https://link.amazon/B02Bj1zUD",
+    swiftblock355s: "https://link.amazon/B0817AytQ",
+    ganmefrosted: "https://link.amazon/B0aTDJ4LS",
+    pack43x3: "https://link.amazon/B02SwSsvP",
+    pack5oscuros: "https://link.amazon/B0fWk1zEQ",
+    pack7roxenda: "https://link.amazon/B0er38RGi",
+    moyursm3v5: "https://link.amazon/B0ffk0GTG",
+    warriorw3x3: "https://link.amazon/B0ay7r6VW",
+    rubikrecube3x3: "https://link.amazon/B0dmRcMD7",
+    gan17magdrive3x3: "https://link.amazon/B03hLy6NE",
+    liangcubercycloneboys3x3: "https://link.amazon/B02UZEm1c",
+    cfmourmagnetic3x3: "https://link.amazon/B0aelyO5P",
+    rubikscubelightup3x3: "https://link.amazon/B01BknT4e",
+    rubiks50anniversary3x3: "https://link.amazon/B0hc61XJV",
     cubo2x2: "",
     cubo4x4: "",
     timer: "",
@@ -11648,6 +11906,27 @@ if (document.readyState === "loading") {
   search.addEventListener('input', filterProducts);
   category.addEventListener('change', filterProducts);
 })();
+</script>
+
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const grid = document.getElementById('affiliateProductGrid');
+  if (!grid) return;
+  const keys = [
+    'liangcubercycloneboys3x3',
+    'cfmourmagnetic3x3',
+    'rubikscubelightup3x3',
+    'rubiks50anniversary3x3'
+  ];
+  keys.forEach(function (key) {
+    const card = document.querySelector('.affiliate-product [data-affiliate="' + key + '"]');
+    if (card) {
+      const article = card.closest('.affiliate-product');
+      if (article && article.parentElement !== grid) grid.appendChild(article);
+    }
+  });
+});
 </script>
 
 </body>
